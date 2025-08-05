@@ -1,1 +1,146 @@
+.datos{
+    display: flex;
+    margin: auto;
+    flex-flow: column wrap;
+    margin-top: 5rem;
+    border-radius: 5px;
+    border: 2px solid rgba(119, 118, 118, 0.678);
+    max-width: 550px;
+    
+}
+h1{
+    text-align: center;
+    margin: 5px 0;
+}
+.datos label{
+    padding: 5px 0;
+    margin: 5px auto; 
+     position: relative;
 
+    
+}
+.datos input{
+    margin: 8px ;
+    border: none  ;
+    border-bottom: 2px solid black;
+
+    outline: none;
+}
+.datos input:focus{
+    outline: none;
+    border-bottom-color: #007bff;
+}
+.datos input::placeholder{
+    font-size: 10px;
+    position: relative;
+    padding: 10px 10px;
+    transition: 2s;
+}
+.datos input::placeholder:focus{
+    top: -10px;
+
+}
+
+.datos select{
+    margin: 8px ;
+    border: none  ;
+    border-bottom: 2px solid black;
+    outline: none;
+}
+
+.registrar {
+    width: 100px;
+    margin: 15px auto;
+    padding: 12px 15px ;
+    border-radius: 10px;
+    background-color: #007bff;
+    color: white;
+    border: transparent;
+    justify-content: center;
+    font-weight: bold
+}
+.registrar:hover{
+    background-color: #0554a8; 
+}
+
+.lista{
+    text-align: center;
+    align-items: center;
+    margin: 50px;
+}
+.tabla{
+    margin: 20px auto;
+    max-width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 10px;
+    background-color: #007bff;
+    padding: 10px;
+    margin-bottom: 50px;
+    color: white;
+    
+}
+
+.tabla th{
+    border: none;
+    border-bottom: 2px solid rgb(247, 246, 246) ;
+    padding: 15px;
+}
+
+.tabla td{
+    padding: 10px;
+    
+}
+.acciones{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.acciones-formulario {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.cancelar {
+    width: 100px;
+    margin: 15px 5px;
+    padding: 12px 15px ;
+    border-radius: 10px;
+    background-color: #6c757d;
+    color: white;
+    border: transparent;
+    font-weight: bold
+}
+.actualizar{
+    width: 100px;
+    margin: 15px 5px;
+    padding: 12px 15px ;
+    border-radius: 10px;
+    background-color: #007bff;
+    color: white;
+    border: transparent;
+    justify-content: center;
+    font-weight: bold
+}
+
+button{
+    border: none;
+
+}
+.editar{
+    margin: 15px 5px;
+    padding: 12px 15px ;
+    border-radius: 10px;
+    background-color: rgb(7, 161, 7);
+    color: white;
+}
+.eliminar{
+    margin: 15px auto;
+    padding: 12px 15px ;
+    border-radius: 10px;
+    background-color: rgb(233, 6, 6);
+    color: white;
+}
